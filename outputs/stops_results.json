@@ -1,0 +1,55 @@
+{
+  "q1": {
+    "n_stops": 10650,
+    "date_range": [
+      "2024-01-01",
+      "2026-05-26"
+    ],
+    "busiest_hour": 13,
+    "quietest_hour": 5,
+    "peak_to_trough_hour_ratio": 10.2,
+    "busiest_weekday": "Wednesday",
+    "quietest_weekday": "Sunday",
+    "weekday_chi2": 354.47,
+    "weekday_p": 1.6975611422401347e-73,
+    "hour_chi2": 1945.35,
+    "hour_p": 0.0
+  },
+  "q2": {
+    "chi_square_semester_vs_summer": {
+      "chi2": 14.816483160775864,
+      "dof": 2,
+      "p_value": 0.0006062357747074647,
+      "cramers_v": 0.03894462363116828,
+      "min_expected": 38.34947282219265
+    },
+    "shares_pct": {
+      "Outside calendar": {
+        "Vehicle": 70.3,
+        "Pedestrian": 29.7,
+        "Bicycle": 0.0
+      },
+      "Semester": {
+        "Vehicle": 70.5,
+        "Pedestrian": 28.2,
+        "Bicycle": 1.4
+      },
+      "Summer break": {
+        "Vehicle": 66.5,
+        "Pedestrian": 31.6,
+        "Bicycle": 1.8
+      },
+      "Winter break": {
+        "Vehicle": 74.2,
+        "Pedestrian": 23.7,
+        "Bicycle": 2.1
+      }
+    },
+    "stops_per_day": {
+      "Semester": 12.46,
+      "Summer break": 11.56,
+      "Winter break": 11.71,
+      "Outside calendar": 10.33
+    }
+  }
+}

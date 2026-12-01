@@ -1,0 +1,5 @@
+period,Vehicle,Pedestrian,Bicycle
+Outside calendar,0.7032,0.2968,0.0
+Semester,0.7047,0.2815,0.0137
+Summer break,0.6652,0.3164,0.0183
+Winter break,0.7424,0.2369,0.0207
