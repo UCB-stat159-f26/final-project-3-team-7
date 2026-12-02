@@ -1,10 +1,10 @@
 library(dplyr)
 library(tidyverse)
 library(lubridate)
-source("../src/helpers.R")
+source("../../src/helpers.R")
 
 # loading raw data
-raw = read.csv("../data/raw-calls-for-service.csv") %>%
+raw = read.csv("../../data/raw/raw-calls-for-service.csv") %>%
       select(CreateDatetime, Call_Type)
 
 # inspecting missing values
@@ -36,4 +36,4 @@ count(call_group, sort=TRUE)
 # saving data table
 clean %>%
   mutate(datetime = format(datetime, "%Y-%m-%d %H:%M:%S")) %>%
-  write_csv("../data/clean-calls-for-service.csv")
+  write_csv("../data/clean-calls.csv")
