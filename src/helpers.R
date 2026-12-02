@@ -47,3 +47,16 @@ count_by <- function(df, ...) {
   df %>% count(..., name = "n")
 }
 
+#' Plot a heatmap of counts by hour and weekday
+#'
+#' @param df A data frame with columns `hour`, `weekday`, and `n`.
+#' @param title Character. Plot title.
+#' @return A ggplot object.
+plot_hour_heatmap <- function(df, title = "") {
+  ggplot(df, aes(x = hour, y = weekday, fill = n)) +
+    geom_tile() +
+    scale_fill_viridis_c() +
+    labs(title = title, x = "Hour of day", y = NULL, fill = "Count") +
+    theme_minimal()
+}
+

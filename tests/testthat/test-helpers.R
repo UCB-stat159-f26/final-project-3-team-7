@@ -26,3 +26,8 @@ test_that("count_by returns correct counts", {
   out <- count_by(df, g)
   expect_equal(out$n[out$g == "a"], 2)
 })
+
+test_that("plot_hour_heatmap returns a ggplot", {
+  df <- data.frame(hour = 0:1, weekday = factor("Mon"), n = c(5, 10))
+  expect_s3_class(plot_hour_heatmap(df), "ggplot")
+})
