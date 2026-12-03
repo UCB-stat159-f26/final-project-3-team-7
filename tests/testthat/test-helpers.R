@@ -31,3 +31,11 @@ test_that("plot_hour_heatmap returns a ggplot", {
   df <- data.frame(hour = 0:1, weekday = factor("Mon"), n = c(5, 10))
   expect_s3_class(plot_hour_heatmap(df), "ggplot")
 })
+
+test_that("group_incident_types groups known types and defaults to Other", {
+  x <- c("Burglary Auto", "Theft from Auto", "Robbery", "Vandalism",
+         "Identity Theft", "2nd Response")
+  expect_equal(group_incident_types(x),
+               c("Burglary", "Theft", "Violent", "Disturbance/Vandalism",
+                 "Fraud", "Other"))
+})

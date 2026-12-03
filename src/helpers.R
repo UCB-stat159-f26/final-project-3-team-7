@@ -60,3 +60,25 @@ plot_hour_heatmap <- function(df, title = "") {
     theme_minimal()
 }
 
+#' Group incident types into broader crime categories
+#'
+#' @param x Character vector of incident types (`Incident_Type`).
+#' @return Character vector of categories: "Theft", "Burglary", "Vehicle",
+#'   "Violent", "Disturbance/Vandalism", "Drugs/Alcohol", "Fraud", or "Other".
+group_incident_types <- function(x) {
+  case_when(
+    grepl("^Theft", x)                                              ~ "Theft",
+    grepl("^Burglary", x)                                           ~ "Burglary",
+    x %in% c("Vehicle Stolen", "Vehicle Recovered",
+             "Vehicle Code Violation")                              ~ "Vehicle",
+    grepl("^Assault|^Sexual Assault", x) |
+      x %in% c("Robbery", "Domestic violence", "Homicide",
+               "Kidnapping", "Child Abuse")                         ~ "Violent",
+    x %in% c("Disturbance", "Disturbance - Noise",
+             "Vandalism", "Arson")                                  ~ "Disturbance/Vandalism",
+    x %in% c("Narcotics Violation", "Alcohol Related Offense",
+             "Driving under the influence")                         ~ "Drugs/Alcohol",
+    x %in% c("Fraud/Forgery", "Identity Theft")                     ~ "Fraud",
+    TRUE                                                            ~ "Other"
+  )
+}
