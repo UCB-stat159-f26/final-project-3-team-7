@@ -1,0 +1,10 @@
+period,stop_type,n,share
+Semester,Bicycle,99,0.013744273219491879
+Semester,Pedestrian,2028,0.2815493544356518
+Semester,Vehicle,5076,0.7047063723448563
+Summer break,Bicycle,47,0.018316445830085737
+Summer break,Pedestrian,812,0.31644583008573657
+Summer break,Vehicle,1707,0.6652377240841777
+Winter break,Bicycle,15,0.02066115702479339
+Winter break,Pedestrian,172,0.2369146005509642
+Winter break,Vehicle,539,0.7424242424242424

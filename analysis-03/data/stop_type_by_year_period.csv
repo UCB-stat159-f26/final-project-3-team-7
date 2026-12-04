@@ -1,0 +1,18 @@
+year,period,stop_type,n,share
+2024,Semester,Bicycle,38,1.2
+2024,Semester,Pedestrian,846,27.3
+2024,Semester,Vehicle,2218,71.5
+2024,Summer break,Bicycle,28,2.2
+2024,Summer break,Pedestrian,407,32.6
+2024,Summer break,Vehicle,812,65.1
+2025,Semester,Bicycle,47,1.6
+2025,Semester,Pedestrian,853,29.4
+2025,Semester,Vehicle,1998,68.9
+2025,Summer break,Bicycle,19,1.5
+2025,Summer break,Pedestrian,379,30.2
+2025,Summer break,Vehicle,856,68.3
+2026,Semester,Bicycle,14,1.2
+2026,Semester,Pedestrian,329,27.3
+2026,Semester,Vehicle,860,71.5
+2026,Summer break,Pedestrian,26,40
+2026,Summer break,Vehicle,39,60

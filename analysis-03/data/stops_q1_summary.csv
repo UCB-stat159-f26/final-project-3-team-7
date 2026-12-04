@@ -1,0 +1,2 @@
+busiest_hour,quietest_hour,peak_trough_ratio,busiest_weekday,quietest_weekday,weekday_chi2,weekday_p,hour_chi2,hour_p
+13,5,10.202152550304165,Wed,Sun,354.4651643311722,1.6975611422401473e-73,1945.3532394366196,0
