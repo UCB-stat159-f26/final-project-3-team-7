@@ -1,6 +1,7 @@
 library(testthat)
 library(dplyr)
-source("../../src/helpers.R")
+library(here)
+source(here("src","helpers.R"))
 
 test_that("add_time_features converts UTC to Pacific time", {
   df <- data.frame(CreateDatetime = c("2026/09/24 20:45:49+00",   # PDT, UTC-7
