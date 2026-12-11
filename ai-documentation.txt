@@ -1,0 +1,15 @@
+AI Documentation: STAT 159 Final Project, Team 7
+
+Calista Kurniawan (analysis-03, LICENSE, website)
+- Used Claude to help write src/stops-helpers.R, its tests, and the analysis-03 notebooks (first in Python, then rewritten in R to match the team's layout).
+- Claude looked up UC Berkeley's semester dates and drafted the LICENSE, website files, and this file.
+- I ran all tests and notebooks on the real data in DataHub and checked the results before committing.
+
+Cindy (analysis-04)
+1. For service_func.py, claude 5.5 was used by asking what regex to use for renaming the columns, the repsonse provided the syntax for lowercase and to match the naming
+2. For service_func.py, claude 5.5 was used to ask how to convert timeszones to one another, claude responded by providing syntax for pd.to_datetime function
+3. For service_func.py, claude 5.5 was used to ask how to format docstrings for each of the function, claude responded by providing an example of a docstring of one of the functions
+
+Irene (analysis-01, analysis-02, main report): [fill in]
+
+Brooke (analysis-07, analysis-08, environment.yml, Makefile): [fill in]
