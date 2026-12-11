@@ -50,27 +50,42 @@ def flag_ped_bike_collisions(df):
 	return flagged
 
 
-def add_semester_indicator(df, semester_windows):
+def add_time_indicator(df, windows, indicator):
 	"""
-	Add boolean column 'is_semester' indicating whether the collision's 'Date'
-	falls within a semester window
+	Add boolean column 'is_<indicator>' indicating whether the collision's 'Date'
+	falls within the given date windows or dates
 
 	Inputs:
 	df : pd.DataFrame
 		Collisions DataFrame with a datetime 'Date' column
-	semester_windows: list of tuple of (str, str)
-		List of (start_date, end_date) strings in 'YYYY-MM-DD' format defining
-		inclusive semester periods
+	windows: list of tuple of (str, str)
+		List of (start_date, end_date) strings in 'YYYY-MM-DD' format or
+		individual days in 'YYYY-MM-DD' format
+	indicator: string
+		String for what times we are indicating (e.g. semester, move-in, game day)
 
 	Ouput:
 	pd.DataFrame
-		Copy of the DataFrame with boolean 'is_semester' column
+		Copy of the DataFrame with boolean 'is_<indicator>' column
 	"""
 	labeled = df.copy()
 	dates = pd.to_datetime(labeled["Date"])
-	intervals = pd.IntervalIndex.from_tuples(
-		[(pd.Timestamp(start), pd.Timestamp(end)) for start, end in semester_windows],
-		closed="both",
-	)
-	labeled["is_semester"] = dates.apply(lambda d: intervals.contains(d).any())
+
+	intervals = []
+	single_dates = []
+	for item in windows:
+		if isinstance(item, (tuple, list)) and len(item) == 2:
+			intervals.append((pd.Timestamp(item[0]), pd.Timestamp(item[1])))
+		else:
+			single_dates.append(pd.Timestamp(item))
+
+	mask = pd.Series(False, index=labeled.index)
+	if intervals:
+		idx = pd.IntervalIndex.from_tuples(intervals, closed="both")
+		mask |= dates.apply(lambda d: pd.notna(d) and idx.contains(d).any())
+	if single_dates:
+		mask |= dates.isin(single_dates)
+		
+	col_name = f"is_{indicator.strip().lower().replace(' ', '_').replace('-', '_')}"
+	labeled[col_name] = mask
 	return labeled

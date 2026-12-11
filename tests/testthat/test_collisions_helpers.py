@@ -5,7 +5,7 @@ sys.path.append("src")
 from collisions_helpers import (
 	clean_collision_dates,
 	flag_ped_bike_collisions,
-	add_semester_indicator,
+	add_time_indicator,
 )
 
 
@@ -34,8 +34,17 @@ def test_flag_ped_bike_collisions():
     assert list(out["is_ped_or_bike"]) == [True, True, False]
 
 
-def test_add_semester_indicator():
-    df = pd.DataFrame({"Date": pd.to_datetime(["2022-09-15", "2022-07-04"])})
-    windows = [("2022-08-24", "2022-12-16")]
-    out = add_semester_indicator(df, windows)
-    assert list(out["is_semester"]) == [True, False]
+def test_add_time_indicator():
+	df = pd.DataFrame({
+		"Date": pd.to_datetime(["2024-08-21", "2024-09-14", "2024-07-04"])
+	})
+
+	# Test (start, end) date window
+	res_move = add_time_indicator(df, [("2024-08-20", "2024-08-30")], "move_in")
+	assert "is_move_in" in res_move.columns
+	assert res_move["is_move_in"].tolist() == [True, False, False]
+
+	# Test single dates
+	res_game = add_time_indicator(df, ["2024-09-14"], "game_day")
+	assert "is_game_day" in res_game.columns
+	assert res_game["is_game_day"].tolist() == [False, True, False]
