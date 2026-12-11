@@ -1,0 +1,3 @@
+1. For service_func.py, claude 5.5 was used by asking what regex to use for renaming the columns, the repsonse provided the syntax for lowercase and to match the naming
+2. For service_func.py, claude 5.5 was used to ask how to convert timeszones to one another, claude responded by providing syntax for pd.to_datetime function
+3. For service_func.py, claude 5.5 was used to ask how to format docstrings for each of the function, claude responded by providing an example of a docstring of one of the functions
