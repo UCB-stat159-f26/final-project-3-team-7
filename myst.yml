@@ -1,0 +1,52 @@
+version: 1
+project:
+  title: Berkeley Police Data and the Academic Calendar
+  description: >-
+    STAT 159 Fall 2026 final project (Team 7). How do calls, crimes, stops,
+    and collisions in Berkeley change between semesters and summer, during
+    move-in week, and on game days?
+  authors:
+    - name: Calista Kurniawan
+    - name: Irene
+    - name: Cindy
+    - name: Brooke Huynh
+  github: https://github.com/UCB-stat159-f26/final-project-3-team-7
+  license:
+    code: BSD-3-Clause
+    content: CC-BY-4.0
+  exclude:
+    - instructions.md
+    - data/**
+    - '**/.ipynb_checkpoints/**'
+  toc:
+    - file: index.md
+    - file: main-report.ipynb
+    - title: "Analysis 1: Calls for service by time of day"
+      children:
+        - file: analysis-01/scripts/calls-cleaning.ipynb
+        - file: analysis-01/scripts/calls-analysis.ipynb
+    - title: "Analysis 2: Crimes across the year"
+      children:
+        - file: analysis-02/scripts/cases-cleaning.ipynb
+        - file: analysis-02/scripts/cases-analysis.ipynb
+    - title: "Analysis 3: Police stops by time and academic calendar"
+      children:
+        - file: analysis-03/scripts/stops-cleaning.ipynb
+        - file: analysis-03/scripts/stops-analysis.ipynb
+    - title: "Analysis 4: Calls near campus and by semester"
+      children:
+        - file: analysis-04/scripts/service-cleaning.ipynb
+        - file: analysis-04/scripts/service-analysis.ipynb
+    - title: "Analysis 7: Pedestrian and bicycle collisions"
+      children:
+        - file: analysis-07/scripts/collisions-cleaning.ipynb
+        - file: analysis-07/scripts/collisions-analysis.ipynb
+    - title: "Analysis 8: Collisions on move-in week and game days"
+      children:
+        - file: analysis-08/scripts/event-collisions-cleaning.ipynb
+        - file: analysis-08/scripts/event-collisions-analysis.ipynb
+    - file: contributions.md
+site:
+  template: book-theme
+  options:
+    logo_text: STAT 159 Team 7
