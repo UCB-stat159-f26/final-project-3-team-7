@@ -1,5 +1,5 @@
 ---
-title: Contributions & Reflections
+# Contributions & Reflections
 ---
 
 All team members agreed to the text on this page.
@@ -16,7 +16,12 @@ All team members agreed to the text on this page.
 
 **Cindy:** [Fill in]
 
-**Brooke Huynh:** [Fill in]
+**Brooke Huynh:**
+
+- Analysis 7 (pedestrian and bike collisions during the semester vs non-semester): collisions data cleaning and analysis notebooks, 3 helper functions in `src/collisions_helpers.py` with tests
+- Analysis 8 (collisions during events versus regular days): collisions data cleaning analysis notebooks, 2 helper functions in `src/collisions_helpers.py` with tests
+- Conda environment
+- Makefile
 
 ## Reflections
 
@@ -42,4 +47,8 @@ One possible improvement for this project would be a clearer game plan with skel
 
 ### Brooke Huynh
 
-[Fill in]
+In this project, I learned about the importance of normalizing collision counts by exposure windows, rather than relying on raw totals. When comparing collisions during the semester versus non-semester and during event days versus regular days, normalizing counts was important in order to compare the figures. I also learned more about designing reusable helper functions with unit tests, making it much easier to keep date-filtering and indicator logic consistent in my analyses.
+
+One challenge I faced was integrating a shared Conda environment and `Makefile` across both R and Python while teammates were actively updating file paths and adding new dependencies. Managing divergent Git branches, reconciling pull requests, and debugging environment kernel registration in Jupyterhub gave me a strong grasp of end-to-end reproducibility.
+
+If I were to do this project again, I would work with my teammates to establish directory structures, naming conventions, and file organization before starting any analyses. Overall, this project taught me more about how modular code, automated testing, and clear Git workflows make collaborative and reproducible data science much smoother.
