@@ -4,11 +4,14 @@ channels:
 - defaults
 dependencies:
 - python=3.11
+- make
 - jupyterlab
 - ipykernel
 - nbconvert
+- mystmd
 - numpy
 - pandas
+- scipy
 - matplotlib
 - seaborn
 - pytest
