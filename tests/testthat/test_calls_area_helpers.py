@@ -1,7 +1,9 @@
-import pandas as pd
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analysis-04" / "scripts"))
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from service_func import rename_columns, load_raw_file, parse_times, one_row_per_incidents
 
 
