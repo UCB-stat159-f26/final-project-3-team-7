@@ -1,0 +1,26 @@
+name: final-project-3-team-7
+channels:
+- conda-forge
+- defaults
+dependencies:
+- python=3.11
+- make
+- jupyterlab
+- ipykernel
+- nbconvert
+- mystmd
+- numpy
+- pandas
+- pyarrow
+- scipy
+- matplotlib
+- seaborn
+- pytest
+- r-base=4.3
+- r-irkernel
+- r-tidyverse
+- r-dplyr
+- r-ggplot2
+- r-lubridate
+- r-here
+- r-testthat
