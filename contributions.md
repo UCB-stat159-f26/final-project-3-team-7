@@ -14,7 +14,10 @@ All team members agreed to the text on this page.
 - Raw data files `raw-calls-for-service.csv` and `raw-cases.csv`.  
 - All parts of the main report.  
 
-**Cindy:** [Fill in]
+**Cindy:** 
+- Analysis 4 (calls for service around campus vs rest of the city at different times of the year): calls for service cleaning and anaylysis notebooks 4 helper functions in `analysis-04/scripts/service_func.py`
+- Test file for analysis 4 helper functions in `tests/testthat/test_calls_area_helpers.py`
+- README
 
 **Brooke Huynh:**
 
