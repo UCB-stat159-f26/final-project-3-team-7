@@ -15,7 +15,7 @@ All team members agreed to the text on this page.
 - All parts of the main report.  
 
 **Cindy:** 
-- Analysis 4 (calls for service around campus vs rest of the city at different times of the year): calls for service cleaning and anaylysis notebooks 4 helper functions in `analysis-04/scripts/service_func.py`
+- Analysis 4 (calls for service around campus vs rest of the city at different times of the year): calls for service cleaning and anaylysis notebooks 4 helper functions in `src/service_func.py`
 - Test file for analysis 4 helper functions in `tests/testthat/test_calls_area_helpers.py`
 - README
 
