@@ -47,7 +47,9 @@ One possible improvement for this project would be a clearer game plan with skel
 ### Cindy Wang
 
 Through this project, I learned about how importance it is to consider all types of situations when merging data to avoid mistakes or overlaps. When I merged the new calls for service data with the old one, I found that some of the calls had invalid time. Therefore, I decided that the logic of if the new one has a time, it would be replaced. Furthermore, I caught that they used different time zones, so I had to normalize it to the Pacific Time Zone. I also learned how useful it is to have our own branches and merge it into main when it is done. I think it is rlly helpful to have pull request so we can check and approve each other's codes. 
+
 One challenge I faced was trying to understand and review my teammates code in R when I did mine in python since we had similar data. I was debating if I should use her cleaned data to do my analysis. To address my concerns, I reached out to the teammate through text and asked her to clarify how her data was cleaned and which files she used. It helped me to understand her code better and to produce analysis that didn't overlap hers. 
+
 One thing I could have done better is to have an outline of what each person is doing earlier into the project. I would also have a requirement page we can check off and the general structure of the repo we are going for. This would prevent us from misunderstandings of file names and structures, and would make our process more efficient. 
 
 ### Brooke Huynh
