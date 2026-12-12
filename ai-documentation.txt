@@ -19,6 +19,12 @@ Cindy (analysis-04,test_calls_area_helpers.py, README)
 11. For service_cleaning.ipynb, claude5.5 was used to ask how to import the helper functins from src, Claude provided the import message that was used
 12. For README.md, claude 5.5 was used to ask how to write the how to run part of the README, claude gave instructions on how it should be formatted and commands to run 
 
-Irene (analysis-01, analysis-02, main report): [fill in]
+Irene (analysis-01, analysis-02, main report):  
+- In the file `src/helpers.R`, Claude Sonnet 5.5 was used for editing script for helper functions.  
+- In the file `tests/testthat/test-helpers.R`, Claude Sonnet 5.5 was used for editing script for unit tests for the helper functions.  
+- In the file `analysis-01/scripts/calls-cleaning.ipynb`, Claude Sonnet 5.5 was used for creating call type groups.  
+- In the file `analysis-01/scripts/calls-analysis.ipynb`, Claude Sonnet 5.5 was used for adding layers to plots to create cleaner and more readable figures.
+- In the file `analysis-02/scripts/cases-cleaning.ipynb`, Claude Sonnet 5.5 was used to create one row per case and incident type groups.  
+- In the file `analysis-02/scripts/cases-analysis.ipynb`, Claude Sonnet 5.5 was used to add or edit plot layers to create cleaner and more readable figures. 
 
 Brooke (analysis-07, analysis-08, environment.yml, Makefile): [fill in]
