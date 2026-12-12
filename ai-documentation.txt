@@ -7,16 +7,17 @@ Calista Kurniawan (analysis-03, LICENSE, website)
 
 Cindy (analysis-04,test_calls_area_helpers.py, README)
 1. For service_func.py, claude 5.5 was used by asking what regex to use for renaming the columns, the repsonse provided the syntax for lowercase and to match the naming
-2. For service_func.py, claude 5.5 was used to ask how to convert timeszones to one another, claude responded by providing syntax for pd.to_datetime function
-3. For service_func.py, claude 5.5 was used to ask how to format docstrings for each of the function, claude responded by providing an example of a docstring of one of the functions
-4. For service_func.py, claude 5.5 was used to ask how to use heatmap to repsent the difference between call timings of the areas, claude responded by suggesting using the crosstab function and separating it by around campus and rest of the city
-5. For service_func.py, claude 5.5 was used to ask how to show sigificance between the difference of call times between areas, claude suggested the use of chi square and Cramér's V and showed syntax of how to use it
-6. For service_func.py, claude 5.5 was used to ask how to show all the types of group calls in the data, claude outputted a list of what the groups are
-7. For service_func.py, claude 5.5 was used to ask how to how to draw a side by side bar chart with ratios, claude showed the syntax and suggested colors and 1.0 line to hightlight the differences
-8. For test_calls_area_helpers.py, claude 5.5 was used to ask how to import the functions from another file into testing, claude responded by providing the import messages for import path and sys.path.insert
-9. For test_calls_area_helpers.py, claude 5.5 was used to ask how to write tests that imports test csv, claude responded by showing the syntax for tmp_path
+2. For service_func.py, claude 5.5 was used to ask how to convert timeszones to one another, Claude responded by providing syntax for pd.to_datetime function
+3. For service_func.py, claude 5.5 was used to ask how to format docstrings for each of the function, Claude responded by providing an example of a docstring of one of the functions
+4. For service_analysis.ipynb, claude 5.5 was used to ask how to use heatmap to repsent the difference between call timings of the areas, Claude responded by suggesting using the crosstab function and separating it by around campus and rest of the city
+5. For service_analysis.ipynb, claude 5.5 was used to ask how to show sigificance between the difference of call times between areas, Claude suggested the use of chi square and Cramér's V and showed syntax of how to use it
+6. For service_analysis.ipynb, claude 5.5 was used to ask how to show all the types of group calls in the data, Claude outputted a list of what the groups are
+7. For service_analysis.ipynb, claude 5.5 was used to ask how to how to draw a side by side bar chart with ratios, Claude showed the syntax and suggested colors and 1.0 line to hightlight the differences
+8. For test_calls_area_helpers.py, claude 5.5 was used to ask how to import the functions from another file into testing, Claude responded by providing the import messages for import path and sys.path.insert
+9. For test_calls_area_helpers.py, claude 5.5 was used to ask how to write tests that imports test csv, Claude responded by showing the syntax for tmp_path
 10. For test_calls_area_helpers.py, claude 5.5 was used to ask how to write tests for checking parsing dates and if there is one row per incident, claude responded by giving an example of what to check for each function
-11. For README.md, claude 5.5 was used to ask how to write the how to run part of the README, claude gave instructions on how it should be formatted and commands to run 
+11. For service_cleaning.ipynb, claude5.5 was used to ask how to import the helper functins from src, Claude provided the import message that was used
+12. For README.md, claude 5.5 was used to ask how to write the how to run part of the README, claude gave instructions on how it should be formatted and commands to run 
 
 Irene (analysis-01, analysis-02, main report): [fill in]
 
