@@ -9,26 +9,35 @@ STAT 159 Fall 2026 · Team 7
 Our main focus was to look at Berkeley police activities during the semester, summer, move-in week, and football game days. In our analysis, we compared calls for service, crime cases, police stops, and collisions across different time and areas.
 
 
-## Files for our Project
-
-- [`main-report.ipynb`](main-report.ipynb) is the main report.
-- [`analysis-01`](analysis-01) through [`analysis-08`](analysis-08) contain the cleaning and analysis notebooks.
-- [`contributions.md`](contributions.md) lists team contributions and reflections.
-- [`LICENSE`](LICENSE) has the code and content licenses.
+- [`main-report.ipynb`](main-report.ipynb): main report
+- [`analysis-01`](analysis-01) through [`analysis-08`](analysis-08): cleaning and analysis notebooks
+- [`contributions.md`](contributions.md): team contributions and reflections
+- [`LICENSE`](LICENSE): code and content licenses
 
 ## How To Run It
 
-The easiest way is to click the Binder badge above.
+One simple way is to click the Binder badge.
 
-To run locally:
+To run locally, install Conda and make, then run:
 
 ```bash
 git clone https://github.com/UCB-stat159-f26/final-project-3-team-7.git
 cd final-project-3-team-7
-jupyter notebook
+make env
+make all
 ```
 
-Open `main-report.ipynb`, then run the notebooks in `analysis-*` folders.
+`make env` creates or updates the Conda environment. `make all` runs the tests and the analysis notebooks.
+
+Useful commands:
+
+```bash
+make test   # Run Python and R tests
+make site   # Build the MyST website
+make clean  # Remove generated files
+```
+
+Open `main-report.ipynb` to read the final results.
 
 ## Data
 
@@ -36,4 +45,4 @@ Data comes from the [Berkeley Police Transparency Hub](https://bpd-transparency-
 
 ## Tests
 
-Tests for the helper functions are in [`tests/`](tests/).
+Python and R tests are stored in [`tests/`](tests/).
